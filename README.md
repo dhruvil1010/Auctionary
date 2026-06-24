@@ -103,13 +103,17 @@ Auctionary is a two-sided marketplace:
 
 ## 📸 Screenshots
 
-> _Add your screenshots here once the app is running — e.g. Home feed, Auction detail (live bidding), Sell page, Profile, Admin dashboard, dark mode._
+### Home feed
+![Home feed](docs/1.png)
 
-```
-![Home](docs/home.png)
-![Auction detail](docs/auction-detail.png)
-```
+### Live bidding
+![Live auction with countdown](docs/2.png)
 
+### Winning an auction
+![Auction won screen](docs/3.png)
+
+### Admin dashboard
+![Admin dashboard](docs/4.png)
 ---
 
 ## 📁 Project Structure
